@@ -217,7 +217,7 @@ export default function Results() {
             selectStudents={selectStudents}
             selected_students={selected_students} 
             />: 
-            <OEnroledMarkSheet
+          <OEnroledMarkSheet
             loading={loading}
             enroled={enroled}
             dispatch={dispatch}

@@ -69,14 +69,14 @@ const OEnroledMarkSheet = ({ enroled, loading, setUpdateStudent, setSelectWhatTo
   const columnDefs = useMemo(() =>[
       { field: "learner_id", headerName: "#", type: "sequence", width: '40px', align:'left' },
       { field: "learner", headerName: "LEARNER", sortable:true, resizable:true, editable:false, width:'180px', align:'left', overflow: "ellipsis" },
-      { field: "gender", headerName: "SEX", editable:false, align:'center'},
+      { field: "gender", headerName: "SEX", editable:false, align:'center',valueFormatter:(value)=>value && value.toLowerCase()==='male'?'M':`F`,},
       { field: "stream", headerName: "STREAM", editable:false, sortable:true, align:'center'},
       ...aoiColumns,
       ...paperColumns,
       { field: "average_aoi", headerName: "AOI", type:'number', cellClassName:'font-semibold', editable:false, align:'center', valueFormatter:(value)=>(value===0?'':String(value || ''))},
       { field: "marks_plas_aoi", headerName: "TOTAL", cellClassName:'font-semibold', editable:false, sortable:true, align:'center'},
       { field: "grade_letter", headerName: "GRADE", editable:false, sortable:true, cellClassName:'italic', align:'center'},
-      { field: "marks_comment", headerName: "COMMENT", editable:false, sortable:true, align:'left', cellClassName:'italic',overflow: "ellipsis", headerClassName:'text-xs p-1'},
+      { field: "marks_comment", headerName: "COMMENT", editable:false, resizable:true, sortable:true, align:'left', cellClassName:'italic',overflow: "ellipsis", headerClassName:'text-xs p-1'},
     ], [paperColumns]);
   // 
 

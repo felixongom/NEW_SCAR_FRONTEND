@@ -145,6 +145,7 @@ export default function AResultTable({transformed_data, loading, setShowDeleting
         overflow: "ellipsis",
         width:'45px',
         align:'center',
+        resizable:true,
         cellRenderer:checkBoxRenderer, 
         headerRenderer:headerCheckBoxRenderer,
         headerCheckbox: true,
@@ -156,7 +157,8 @@ export default function AResultTable({transformed_data, loading, setShowDeleting
         align: "left", 
         overflow: "ellipsis",
         headerClassName:'text-xs px-1',
-        editable:false
+        editable:false,
+        resizable:true,
       },
       { field: "STUDENT NAME",
         headerClassName:'text-xs p-1', 
@@ -165,6 +167,7 @@ export default function AResultTable({transformed_data, loading, setShowDeleting
         align: "left", 
         sortable:true,
         editable:false,
+        resizable:true,
       },
       { field: "SEX", 
         headerClassName:'text-xs p-1',
@@ -189,7 +192,8 @@ export default function AResultTable({transformed_data, loading, setShowDeleting
         sortable:true,
         align: "center",
         width:'100px',
-        editable:false
+        editable:false,
+        resizable:true,
       },
       { field: "num_subjects", 
         headerName:'SUBJ',
@@ -251,6 +255,7 @@ export default function AResultTable({transformed_data, loading, setShowDeleting
         headerClassName:'text-xs p-1',
         cellRenderer:linkRenderer,
         align: "center",
+        resizable:true
       },
   ]
 

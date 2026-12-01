@@ -154,7 +154,8 @@ export default function OResultTable({transformed_data,loading, setShowDeletingP
         cellRenderer:checkBoxRenderer, 
         headerRenderer:headerCheckBoxRenderer,
         headerCheckbox: true,
-        type:'boolean'
+        type:'boolean',
+        resizable:true,
       },
       { 
         field: "learner_id", headerName: "STUDENT NO.",
@@ -173,6 +174,7 @@ export default function OResultTable({transformed_data,loading, setShowDeletingP
         align: "left", 
         sortable:true,
         editable:true,
+        resizable:true,
       },
       { field: "SEX", 
         headerClassName:'text-xs p-1',
@@ -236,6 +238,7 @@ export default function OResultTable({transformed_data,loading, setShowDeletingP
         overflow: "ellipsis",
         sortable:true,
         editable:false,
+        resizable:true,
         type:'text'
       },
       { field: "PSN_IN_STREAM", 
@@ -271,6 +274,7 @@ export default function OResultTable({transformed_data,loading, setShowDeletingP
         headerClassName:'text-xs p-1',
         cellRenderer:linkRenderer,
         align: "center",
+        resizable:true
       },
   ]
 

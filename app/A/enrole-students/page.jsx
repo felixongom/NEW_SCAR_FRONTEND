@@ -309,7 +309,7 @@ export default function AoneClass() {
         headerStyle:{backgroundColor:'#fff', color:theme_bg},
         cellStyle:{borderBottom:`1px solid ${colors.lighter_70}`},
         cellRenderer:linkRenderer,
-        align: "left", 
+        align: "center", 
       },
     ];
 
@@ -411,12 +411,7 @@ export default function AoneClass() {
           columns={columns}
           rows={students}
           getRowId={(r) => r.id}
-          editable
-          // onRowsChange={setRows}
-          // columnFilters={true}
-          
           className="overflow-y-hidden shadow-none rounded-md"
-          // styles={{root:{background:'magenta'}}}
           triped
           searchable
           searchPlaceholder="Seach students ..."

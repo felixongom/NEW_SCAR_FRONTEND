@@ -47,14 +47,14 @@ const EnroledMarkSheet = ({ enroled,  loading, setUpdateStudent, setSelectWhatTo
 
   const columnDefs = useMemo(() =>[
     { field: "learner_id", headerName: "#", type: "sequence", width: '40px', align:'left' },
-    { field: "learner", headerName: "LEARNER", sortable:true, editable:false, width:'180px', align:'left', overflow: "ellipsis" },
-    { field: "gender", headerName: "SEX", editable:false, align:'center', valueFormatter:(value)=>value?.toLowerCase()?.includes('female')?'F':'M'},
+    { field: "learner", headerName: "LEARNER", sortable:true, resizable:true, editable:false, width:'180px', align:'left', overflow: "ellipsis" },
+    { field: "gender", headerName: "SEX", editable:false, align:'center', valueFormatter:(value)=>value && value.toLowerCase()==='male'?'M':`F`},
     { field: "stream", headerName: "STREAM", editable:false, sortable:true, align:'center'},
     ...paperColumns,
     { field: "marks_string_05",editable:false, headerName: "HOLDER", width: 100, align:'center'},
     { field: "grade_string", headerName: "SCORE",editable:false, width: 100, align:'center',cellClassName:'italic'},
     { field: "grade_letter", headerName: "GRADE",editable:false, width: 100, align:'center', sortable:true, cellClassName:'italic'},
-    { field: "comment", headerName: "COMMENT", editable:false, width:'140px', overflow:'ellipsis', editable:false,cellClassName:'italic'},
+    { field: "comment", headerName: "COMMENT", editable:false, resizable:true, width:'140px', overflow:'ellipsis', editable:false,cellClassName:'italic'},
   ], [paperColumns]);
 
   // 
