@@ -183,6 +183,7 @@ const OEnroledMarkSheet = ({ enroled, loading, setUpdateStudent, setSelectWhatTo
           searchable
           searchPlaceholder="Search students . . ."
           emptyMessage="No Data Yet . . ."
+          rowAnimation={{ enter: "bounce", exit: "slide-up" }}
              
           loading={loading}
           loadingRows={12}
